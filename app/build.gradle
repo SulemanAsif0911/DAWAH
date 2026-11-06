@@ -1,0 +1,49 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.sakeenah.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.sakeenah.app'
+        minSdk 24
+        targetSdk 34
+        versionCode 8
+        versionName '8.0'
+    }
+
+    signingConfigs {
+        main {
+            storeFile file('sakeenah.jks')
+            storePassword 'sakeenah123'
+            keyAlias 'sakeenah'
+            keyPassword 'sakeenah123'
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.main
+            minifyEnabled false
+        }
+        debug {
+            signingConfig signingConfigs.main
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.11.0'
+}

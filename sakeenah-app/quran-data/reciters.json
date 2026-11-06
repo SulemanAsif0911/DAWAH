@@ -1,0 +1,106 @@
+{
+  "onlineBase": "https://everyayah.com/data/",
+  "default": "alafasy",
+  "reciters": [
+    {
+      "id": "alafasy",
+      "name": "Mishary Rashid Alafasy",
+      "ar": "مشاري راشد العفاسي",
+      "folders": [
+        "Alafasy_128kbps"
+      ],
+      "approxMB": 700,
+      "cdn": "ar.alafasy"
+    },
+    {
+      "id": "sudais",
+      "name": "Abdul Rahman As-Sudais",
+      "ar": "عبد الرحمن السديس",
+      "folders": [
+        "Abdurrahmaan_As-Sudais_192kbps",
+        "Abdurrahmaan_As-Sudais_64kbps"
+      ],
+      "approxMB": 900,
+      "cdn": "ar.abdurrahmaansudais"
+    },
+    {
+      "id": "shuraim",
+      "name": "Saud Ash-Shuraim",
+      "ar": "سعود الشريم",
+      "folders": [
+        "Saood_ash-Shuraym_128kbps",
+        "Saood_ash-Shuraym_64kbps"
+      ],
+      "approxMB": 600,
+      "cdn": "ar.saoodshuraym"
+    },
+    {
+      "id": "dossari",
+      "name": "Yasser Ad-Dossari",
+      "ar": "ياسر الدوسري",
+      "folders": [
+        "Yasser_Ad-Dussary_128kbps"
+      ],
+      "approxMB": 650
+    },
+    {
+      "id": "muaiqly",
+      "name": "Maher Al-Muaiqly",
+      "ar": "ماهر المعيقلي",
+      "folders": [
+        "Maher_AlMuaiqly_64kbps"
+      ],
+      "cdn": "ar.mahermuaiqly",
+      "approxMB": 450
+    },
+    {
+      "id": "ghamdi",
+      "name": "Saad Al-Ghamdi",
+      "ar": "سعد الغامدي",
+      "folders": [
+        "Ghamadi_40kbps"
+      ],
+      "approxMB": 200
+    },
+    {
+      "id": "alijaber",
+      "name": "Ali Jaber",
+      "ar": "علي جابر",
+      "folders": [
+        "Ali_Jaber_64kbps"
+      ],
+      "approxMB": 350
+    }
+  ],
+  "translations": [
+    {
+      "id": "ur",
+      "name": "Urdu translation (audio)",
+      "nameUr": "اردو ترجمہ (آڈیو)",
+      "folders": [
+        "translations/urdu_shamshad_ali_khan_46kbps",
+        "Urdu_Shamshad_Ali_Khan_46kbps"
+      ],
+      "approxMB": 300,
+      "cdn": "ur.khan"
+    },
+    {
+      "id": "en",
+      "name": "English translation (audio)",
+      "nameUr": "انگریزی ترجمہ (آڈیو)",
+      "folders": [
+        "English/Sahih_Intnl_Ibrahim_Walk_192kbps",
+        "translations/English_Sahih_Intnl_Ibrahim_Walk_192kbps"
+      ],
+      "approxMB": 1000,
+      "cdn": "en.walk"
+    }
+  ],
+  "cdnBase": "https://cdn.islamic.network/quran/audio/",
+  "cdnBitrates": [
+    64,
+    128,
+    192,
+    32
+  ]
+}
